@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W126](previewimage.png)
 
+## History
+
+The second generation of the S-Class made its debut at Frankfurt in 1979. The **W126** arrived after a decade of rising fuel prices. Mercedes-Benz reduced weight and aerodynamic drag, and the large chrome bumpers of the W116 gave way to integrated bumpers and protective panels running along the lower body.
+
+In 1981 Mercedes-Benz began offering a driver’s airbag paired with a belt tensioner for the front passenger. Later that year the 380 SEC and 500 SEC appeared. The coupés shared the saloons’ engineering but had a shorter wheelbase, pillarless side windows and a large central star in a broad grille.
+
+The 1985 revision brought new six-cylinder engines and the 5.6-litre V8. The **560 SEL** and **560 SEC** gave that engine two distinctive settings, a long-wheelbase saloon with generous rear accommodation and a four-seat grand tourer. Both remained at the top of the range into 1991.
+
 ## Installation
 
 1. [Download 900000126.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W126/raw/refs/heads/main/production/900000126.zip).
