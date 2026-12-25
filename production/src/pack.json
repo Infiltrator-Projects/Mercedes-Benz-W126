@@ -1,0 +1,1991 @@
+{
+  "id": "900000126",
+  "repo": "Mercedes-Benz-W126",
+  "pack": "W126",
+  "series": 126,
+  "brand": "MB",
+  "mark": "W126",
+  "title": "Mercedes-Benz W126",
+  "note": "Mercedes-Benz W126 covers 29 configurations with in-game availability spanning 1979–1991. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W126 covers 29 configurations with in-game availability spanning 1979–1991. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2"
+  ],
+  "gears": 4,
+  "rpm": 20,
+  "cylinders": 8,
+  "vehicles": {
+    "w126_260se_118kw": {
+      "name": "Mercedes-Benz 260 SE (W126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 260 SE (W126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 118",
+        "$MOVEMENT_EMPTY_WEIGHT 1.57",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1985 1991",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.41861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.41861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.36623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.36623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.43724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.43724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.46676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.46676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.45305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gears": [
+        54.79,
+        95.89,
+        157.53,
+        200.0
+      ],
+      "dimensions": {
+        "length": 5.02,
+        "height": 1.43,
+        "axle_z": [
+          1.585,
+          -1.35
+        ],
+        "wheel_radius": 0.3232,
+        "track_half": [
+          0.7714,
+          0.75
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "w126_260se_122kw": {
+      "name": "Mercedes-Benz 260 SE (W126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 260 SE (W126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 122",
+        "$MOVEMENT_EMPTY_WEIGHT 1.57",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1985 1989",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.41861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.41861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.36623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.36623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.43724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.43724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.46676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.46676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.45305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gears": [
+        54.79,
+        95.89,
+        157.53,
+        200.0
+      ],
+      "dimensions": {
+        "length": 5.02,
+        "height": 1.43,
+        "axle_z": [
+          1.585,
+          -1.35
+        ],
+        "wheel_radius": 0.3232,
+        "track_half": [
+          0.7714,
+          0.75
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "w126_280s": {
+      "name": "Mercedes-Benz 280 S (W126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 280 S (W126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 115",
+        "$MOVEMENT_EMPTY_WEIGHT 1.56",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1979 1985",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.41861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.41861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.36623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.36623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.43724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.43724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.46676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.46676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.45305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gears": [
+        54.79,
+        95.89,
+        157.53,
+        200.0
+      ],
+      "dimensions": {
+        "length": 5.02,
+        "height": 1.43,
+        "axle_z": [
+          1.585,
+          -1.35
+        ],
+        "wheel_radius": 0.3232,
+        "track_half": [
+          0.7714,
+          0.75
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "w126_280se": {
+      "name": "Mercedes-Benz 280 SE (W126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 280 SE (W126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 136",
+        "$MOVEMENT_EMPTY_WEIGHT 1.56",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1979 1985",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.41861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.41861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.36623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.36623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.43724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.43724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.46676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.46676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.45305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gears": [
+        57.53,
+        100.68,
+        165.41,
+        210.0
+      ],
+      "dimensions": {
+        "length": 5.02,
+        "height": 1.43,
+        "axle_z": [
+          1.585,
+          -1.35
+        ],
+        "wheel_radius": 0.3232,
+        "track_half": [
+          0.7714,
+          0.75
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "w126_300se_132kw": {
+      "name": "Mercedes-Benz 300 SE (W126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 300 SE (W126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 132",
+        "$MOVEMENT_EMPTY_WEIGHT 1.57",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1985 1991",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.41861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.41861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.36623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.36623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.43724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.43724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.46676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.46676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.45305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gears": [
+        54.79,
+        95.89,
+        157.53,
+        200.0
+      ],
+      "dimensions": {
+        "length": 5.02,
+        "height": 1.43,
+        "axle_z": [
+          1.585,
+          -1.35
+        ],
+        "wheel_radius": 0.3232,
+        "track_half": [
+          0.7714,
+          0.75
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "w126_300se_138kw": {
+      "name": "Mercedes-Benz 300 SE (W126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 300 SE (W126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 138",
+        "$MOVEMENT_EMPTY_WEIGHT 1.57",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1985 1989",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.41861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.41861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.36623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.36623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.43724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.43724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.46676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.46676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.45305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gears": [
+        57.53,
+        100.68,
+        165.41,
+        210.0
+      ],
+      "dimensions": {
+        "length": 5.02,
+        "height": 1.43,
+        "axle_z": [
+          1.585,
+          -1.35
+        ],
+        "wheel_radius": 0.3232,
+        "track_half": [
+          0.7714,
+          0.75
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "w126_380se_1980": {
+      "name": "Mercedes-Benz 380 SE (W126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 380 SE (W126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 215",
+        "$MOVEMENT_POWER_KW 160",
+        "$MOVEMENT_EMPTY_WEIGHT 1.595",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1980 1981",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.41861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.41861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.36623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.36623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.43724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.43724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.46676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.46676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.45305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 215,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gears": [
+        58.9,
+        103.08,
+        169.35,
+        215.0
+      ],
+      "dimensions": {
+        "length": 5.02,
+        "height": 1.43,
+        "axle_z": [
+          1.585,
+          -1.35
+        ],
+        "wheel_radius": 0.3232,
+        "track_half": [
+          0.7714,
+          0.75
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "w126_380se_1981": {
+      "name": "Mercedes-Benz 380 SE (W126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 380 SE (W126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 150",
+        "$MOVEMENT_EMPTY_WEIGHT 1.595",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1981 1985",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.41861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.41861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.36623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.36623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.43724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.43724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.46676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.46676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.45305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gears": [
+        57.53,
+        100.68,
+        165.41,
+        210.0
+      ],
+      "dimensions": {
+        "length": 5.02,
+        "height": 1.43,
+        "axle_z": [
+          1.585,
+          -1.35
+        ],
+        "wheel_radius": 0.3232,
+        "track_half": [
+          0.7714,
+          0.75
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "w126_420se": {
+      "name": "Mercedes-Benz 420 SE (W126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 420 SE (W126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 220",
+        "$MOVEMENT_POWER_KW 165",
+        "$MOVEMENT_EMPTY_WEIGHT 1.62",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1987 1991",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.41861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.41861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.36623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.36623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.43724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.43724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.46676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.46676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.45305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 220,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gears": [
+        60.27,
+        105.48,
+        173.29,
+        220.0
+      ],
+      "dimensions": {
+        "length": 5.02,
+        "height": 1.43,
+        "axle_z": [
+          1.585,
+          -1.35
+        ],
+        "wheel_radius": 0.3232,
+        "track_half": [
+          0.7714,
+          0.75
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "w126_500se_1980": {
+      "name": "Mercedes-Benz 500 SE (W126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 500 SE (W126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 225",
+        "$MOVEMENT_POWER_KW 177",
+        "$MOVEMENT_EMPTY_WEIGHT 1.62",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1980 1981",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.41861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.41861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.36623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.36623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.43724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.43724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.46676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.46676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.45305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 225,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gears": [
+        61.64,
+        107.88,
+        177.23,
+        225.0
+      ],
+      "dimensions": {
+        "length": 5.02,
+        "height": 1.43,
+        "axle_z": [
+          1.585,
+          -1.35
+        ],
+        "wheel_radius": 0.3232,
+        "track_half": [
+          0.7714,
+          0.75
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "w126_500se_1981": {
+      "name": "Mercedes-Benz 500 SE (W126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 500 SE (W126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 225",
+        "$MOVEMENT_POWER_KW 170",
+        "$MOVEMENT_EMPTY_WEIGHT 1.62",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1981 1985",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.41861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.41861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.36623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.36623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.43724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.43724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.46676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.46676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.45305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 225,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gears": [
+        61.64,
+        107.88,
+        177.23,
+        225.0
+      ],
+      "dimensions": {
+        "length": 5.02,
+        "height": 1.43,
+        "axle_z": [
+          1.585,
+          -1.35
+        ],
+        "wheel_radius": 0.3232,
+        "track_half": [
+          0.7714,
+          0.75
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "w126_500se_1985": {
+      "name": "Mercedes-Benz 500 SE (W126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 500 SE (W126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 180",
+        "$MOVEMENT_EMPTY_WEIGHT 1.62",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1985 1987",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.41861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.41861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.36623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.36623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.43724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.43724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.46676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.46676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.45305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gears": [
+        63.01,
+        110.27,
+        181.16,
+        230.0
+      ],
+      "dimensions": {
+        "length": 5.02,
+        "height": 1.43,
+        "axle_z": [
+          1.585,
+          -1.35
+        ],
+        "wheel_radius": 0.3232,
+        "track_half": [
+          0.7714,
+          0.75
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "w126_560se": {
+      "name": "Mercedes-Benz 560 SE (W126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 560 SE (W126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 220",
+        "$MOVEMENT_EMPTY_WEIGHT 1.8",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1988 1989",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.41861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.41861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.36623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.36623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.43724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.43724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.46676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.46676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.45305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gears": [
+        68.49,
+        119.86,
+        196.92,
+        250.0
+      ],
+      "dimensions": {
+        "length": 5.02,
+        "height": 1.43,
+        "axle_z": [
+          1.585,
+          -1.35
+        ],
+        "wheel_radius": 0.3232,
+        "track_half": [
+          0.7714,
+          0.75
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "v126_280sel": {
+      "name": "Mercedes-Benz 280 SEL (V126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 280 SEL (V126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 136",
+        "$MOVEMENT_EMPTY_WEIGHT 1.59",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1980 1985",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.48861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.48861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.43623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.43623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.50724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.50724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.53676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.53676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.52305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        57.53,
+        100.68,
+        165.41,
+        210.0
+      ],
+      "dimensions": {
+        "length": 5.16,
+        "height": 1.43,
+        "axle_z": [
+          1.655,
+          -1.42
+        ],
+        "wheel_radius": 0.3311,
+        "track_half": [
+          0.7658,
+          0.7419
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "v126_300sel_132kw": {
+      "name": "Mercedes-Benz 300 SEL (V126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 300 SEL (V126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 132",
+        "$MOVEMENT_EMPTY_WEIGHT 1.59",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1985 1991",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.48861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.48861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.43623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.43623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.50724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.50724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.53676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.53676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.52305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        54.79,
+        95.89,
+        157.53,
+        200.0
+      ],
+      "dimensions": {
+        "length": 5.16,
+        "height": 1.43,
+        "axle_z": [
+          1.655,
+          -1.42
+        ],
+        "wheel_radius": 0.3311,
+        "track_half": [
+          0.7658,
+          0.7419
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "v126_300sel_138kw": {
+      "name": "Mercedes-Benz 300 SEL (V126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 300 SEL (V126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 205",
+        "$MOVEMENT_POWER_KW 138",
+        "$MOVEMENT_EMPTY_WEIGHT 1.59",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1985 1989",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.48861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.48861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.43623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.43623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.50724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.50724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.53676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.53676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.52305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 205,
+      "siren": false,
+      "paint": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        56.16,
+        98.29,
+        161.47,
+        205.0
+      ],
+      "dimensions": {
+        "length": 5.16,
+        "height": 1.43,
+        "axle_z": [
+          1.655,
+          -1.42
+        ],
+        "wheel_radius": 0.3311,
+        "track_half": [
+          0.7658,
+          0.7419
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "v126_380sel_1980": {
+      "name": "Mercedes-Benz 380 SEL (V126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 380 SEL (V126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 215",
+        "$MOVEMENT_POWER_KW 160",
+        "$MOVEMENT_EMPTY_WEIGHT 1.625",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1980 1981",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.48861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.48861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.43623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.43623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.50724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.50724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.53676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.53676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.52305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 215,
+      "siren": false,
+      "paint": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        58.9,
+        103.08,
+        169.35,
+        215.0
+      ],
+      "dimensions": {
+        "length": 5.16,
+        "height": 1.43,
+        "axle_z": [
+          1.655,
+          -1.42
+        ],
+        "wheel_radius": 0.3311,
+        "track_half": [
+          0.7658,
+          0.7419
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "v126_380sel_1981": {
+      "name": "Mercedes-Benz 380 SEL (V126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 380 SEL (V126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 150",
+        "$MOVEMENT_EMPTY_WEIGHT 1.625",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1981 1985",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.48861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.48861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.43623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.43623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.50724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.50724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.53676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.53676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.52305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        57.53,
+        100.68,
+        165.41,
+        210.0
+      ],
+      "dimensions": {
+        "length": 5.16,
+        "height": 1.43,
+        "axle_z": [
+          1.655,
+          -1.42
+        ],
+        "wheel_radius": 0.3311,
+        "track_half": [
+          0.7658,
+          0.7419
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "v126_420sel_1985": {
+      "name": "Mercedes-Benz 420 SEL (V126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 420 SEL (V126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 215",
+        "$MOVEMENT_POWER_KW 150",
+        "$MOVEMENT_EMPTY_WEIGHT 1.65",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1985 1987",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.48861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.48861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.43623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.43623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.50724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.50724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.53676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.53676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.52305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 215,
+      "siren": false,
+      "paint": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        58.9,
+        103.08,
+        169.35,
+        215.0
+      ],
+      "dimensions": {
+        "length": 5.16,
+        "height": 1.43,
+        "axle_z": [
+          1.655,
+          -1.42
+        ],
+        "wheel_radius": 0.3311,
+        "track_half": [
+          0.7658,
+          0.7419
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "v126_420sel_1987": {
+      "name": "Mercedes-Benz 420 SEL (V126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 420 SEL (V126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 220",
+        "$MOVEMENT_POWER_KW 165",
+        "$MOVEMENT_EMPTY_WEIGHT 1.65",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1987 1991",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.48861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.48861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.43623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.43623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.50724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.50724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.53676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.53676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.52305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 220,
+      "siren": false,
+      "paint": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        60.27,
+        105.48,
+        173.29,
+        220.0
+      ],
+      "dimensions": {
+        "length": 5.16,
+        "height": 1.43,
+        "axle_z": [
+          1.655,
+          -1.42
+        ],
+        "wheel_radius": 0.3311,
+        "track_half": [
+          0.7658,
+          0.7419
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "v126_500sel_1980": {
+      "name": "Mercedes-Benz 500 SEL (V126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 500 SEL (V126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 225",
+        "$MOVEMENT_POWER_KW 177",
+        "$MOVEMENT_EMPTY_WEIGHT 1.65",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1980 1981",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.48861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.48861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.43623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.43623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.50724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.50724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.53676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.53676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.52305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 225,
+      "siren": false,
+      "paint": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        61.64,
+        107.88,
+        177.23,
+        225.0
+      ],
+      "dimensions": {
+        "length": 5.16,
+        "height": 1.43,
+        "axle_z": [
+          1.655,
+          -1.42
+        ],
+        "wheel_radius": 0.3311,
+        "track_half": [
+          0.7658,
+          0.7419
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "v126_500sel_1981": {
+      "name": "Mercedes-Benz 500 SEL (V126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 500 SEL (V126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 225",
+        "$MOVEMENT_POWER_KW 170",
+        "$MOVEMENT_EMPTY_WEIGHT 1.65",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1981 1985",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.48861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.48861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.43623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.43623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.50724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.50724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.53676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.53676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.52305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 225,
+      "siren": false,
+      "paint": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        61.64,
+        107.88,
+        177.23,
+        225.0
+      ],
+      "dimensions": {
+        "length": 5.16,
+        "height": 1.43,
+        "axle_z": [
+          1.655,
+          -1.42
+        ],
+        "wheel_radius": 0.3311,
+        "track_half": [
+          0.7658,
+          0.7419
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "v126_500sel_1985": {
+      "name": "Mercedes-Benz 500 SEL (V126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 500 SEL (V126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 180",
+        "$MOVEMENT_EMPTY_WEIGHT 1.65",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1985 1987",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.48861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.48861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.43623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.43623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.50724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.50724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.53676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.53676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.52305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        63.01,
+        110.27,
+        181.16,
+        230.0
+      ],
+      "dimensions": {
+        "length": 5.16,
+        "height": 1.43,
+        "axle_z": [
+          1.655,
+          -1.42
+        ],
+        "wheel_radius": 0.3311,
+        "track_half": [
+          0.7658,
+          0.7419
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "v126_560sel": {
+      "name": "Mercedes-Benz 560 SEL (V126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 560 SEL (V126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 220",
+        "$MOVEMENT_EMPTY_WEIGHT 1.83",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1985 1989",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.69511 2.48861",
+        "$LIGHT_FORWARD 0.64811 0.69511 2.48861",
+        "$LIGHT_BLINKER -0.81217 0.69611 2.43623",
+        "$LIGHT_BLINKER 0.81217 0.69611 2.43623",
+        "$LIGHT_BACKWARD -0.57881 0.68019 -2.50724",
+        "$LIGHT_BACKWARD 0.57881 0.68019 -2.50724",
+        "$LIGHT_BLINKER -0.77854 0.68019 -2.53676",
+        "$LIGHT_BLINKER 0.77854 0.68019 -2.53676",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.23369 -2.52305",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        68.49,
+        119.86,
+        196.92,
+        250.0
+      ],
+      "dimensions": {
+        "length": 5.16,
+        "height": 1.43,
+        "axle_z": [
+          1.655,
+          -1.42
+        ],
+        "wheel_radius": 0.3311,
+        "track_half": [
+          0.7658,
+          0.7419
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "c126_380sec": {
+      "name": "Mercedes-Benz 380 SEC (C126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 380 SEC (C126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 150",
+        "$MOVEMENT_EMPTY_WEIGHT 1.585",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1981 1985",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.67372 2.37611",
+        "$LIGHT_FORWARD 0.64811 0.67372 2.37611",
+        "$LIGHT_BLINKER -0.81217 0.67469 2.32373",
+        "$LIGHT_BLINKER 0.81217 0.67469 2.32373",
+        "$LIGHT_BACKWARD -0.57881 0.65927 -2.39474",
+        "$LIGHT_BACKWARD 0.57881 0.65927 -2.39474",
+        "$LIGHT_BLINKER -0.77854 0.65927 -2.42426",
+        "$LIGHT_BLINKER 0.77854 0.65927 -2.42426",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.22650 -2.41055",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "gears": [
+        57.53,
+        100.68,
+        165.41,
+        210.0
+      ],
+      "dimensions": {
+        "length": 4.935,
+        "height": 1.386,
+        "axle_z": [
+          1.5425,
+          -1.3075
+        ],
+        "wheel_radius": 0.3132,
+        "track_half": [
+          0.7714,
+          0.75
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "c126_420sec": {
+      "name": "Mercedes-Benz 420 SEC (C126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 420 SEC (C126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 218",
+        "$MOVEMENT_POWER_KW 160",
+        "$MOVEMENT_EMPTY_WEIGHT 1.64",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1985 1987",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.67372 2.37611",
+        "$LIGHT_FORWARD 0.64811 0.67372 2.37611",
+        "$LIGHT_BLINKER -0.81217 0.67469 2.32373",
+        "$LIGHT_BLINKER 0.81217 0.67469 2.32373",
+        "$LIGHT_BACKWARD -0.57881 0.65927 -2.39474",
+        "$LIGHT_BACKWARD 0.57881 0.65927 -2.39474",
+        "$LIGHT_BLINKER -0.77854 0.65927 -2.42426",
+        "$LIGHT_BLINKER 0.77854 0.65927 -2.42426",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.22650 -2.41055",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 218,
+      "siren": false,
+      "paint": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "gears": [
+        59.73,
+        104.52,
+        171.71,
+        218.0
+      ],
+      "dimensions": {
+        "length": 4.935,
+        "height": 1.386,
+        "axle_z": [
+          1.5425,
+          -1.3075
+        ],
+        "wheel_radius": 0.3132,
+        "track_half": [
+          0.7714,
+          0.75
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "c126_500sec_1981": {
+      "name": "Mercedes-Benz 500 SEC (C126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 500 SEC (C126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 225",
+        "$MOVEMENT_POWER_KW 170",
+        "$MOVEMENT_EMPTY_WEIGHT 1.61",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1981 1985",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.67372 2.37611",
+        "$LIGHT_FORWARD 0.64811 0.67372 2.37611",
+        "$LIGHT_BLINKER -0.81217 0.67469 2.32373",
+        "$LIGHT_BLINKER 0.81217 0.67469 2.32373",
+        "$LIGHT_BACKWARD -0.57881 0.65927 -2.39474",
+        "$LIGHT_BACKWARD 0.57881 0.65927 -2.39474",
+        "$LIGHT_BLINKER -0.77854 0.65927 -2.42426",
+        "$LIGHT_BLINKER 0.77854 0.65927 -2.42426",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.22650 -2.41055",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 225,
+      "siren": false,
+      "paint": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "gears": [
+        61.64,
+        107.88,
+        177.23,
+        225.0
+      ],
+      "dimensions": {
+        "length": 4.935,
+        "height": 1.386,
+        "axle_z": [
+          1.5425,
+          -1.3075
+        ],
+        "wheel_radius": 0.3132,
+        "track_half": [
+          0.7714,
+          0.75
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "c126_500sec_1985": {
+      "name": "Mercedes-Benz 500 SEC (C126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 500 SEC (C126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 180",
+        "$MOVEMENT_EMPTY_WEIGHT 1.64",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1985 1987",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.67372 2.37611",
+        "$LIGHT_FORWARD 0.64811 0.67372 2.37611",
+        "$LIGHT_BLINKER -0.81217 0.67469 2.32373",
+        "$LIGHT_BLINKER 0.81217 0.67469 2.32373",
+        "$LIGHT_BACKWARD -0.57881 0.65927 -2.39474",
+        "$LIGHT_BACKWARD 0.57881 0.65927 -2.39474",
+        "$LIGHT_BLINKER -0.77854 0.65927 -2.42426",
+        "$LIGHT_BLINKER 0.77854 0.65927 -2.42426",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.22650 -2.41055",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "gears": [
+        63.01,
+        110.27,
+        181.16,
+        230.0
+      ],
+      "dimensions": {
+        "length": 4.935,
+        "height": 1.386,
+        "axle_z": [
+          1.5425,
+          -1.3075
+        ],
+        "wheel_radius": 0.3132,
+        "track_half": [
+          0.7714,
+          0.75
+        ],
+        "tyre_width": 0.20381
+      }
+    },
+    "c126_560sec": {
+      "name": "Mercedes-Benz 560 SEC (C126)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 560 SEC (C126)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 220",
+        "$MOVEMENT_EMPTY_WEIGHT 1.82",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1985 1989",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.64811 0.67372 2.37611",
+        "$LIGHT_FORWARD 0.64811 0.67372 2.37611",
+        "$LIGHT_BLINKER -0.81217 0.67469 2.32373",
+        "$LIGHT_BLINKER 0.81217 0.67469 2.32373",
+        "$LIGHT_BACKWARD -0.57881 0.65927 -2.39474",
+        "$LIGHT_BACKWARD 0.57881 0.65927 -2.39474",
+        "$LIGHT_BLINKER -0.77854 0.65927 -2.42426",
+        "$LIGHT_BLINKER 0.77854 0.65927 -2.42426",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.44634 0.22650 -2.41055",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "gears": [
+        68.49,
+        119.86,
+        196.92,
+        250.0
+      ],
+      "dimensions": {
+        "length": 4.935,
+        "height": 1.386,
+        "axle_z": [
+          1.5425,
+          -1.3075
+        ],
+        "wheel_radius": 0.3132,
+        "track_half": [
+          0.7714,
+          0.75
+        ],
+        "tyre_width": 0.20381
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "6": {
+      "rgb": "b6995b",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "7": {
+      "rgb": "637d8a",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "8": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "9": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "10": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "11": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "12": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "13": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "14": {
+      "rgb": "b6995b",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "15": {
+      "rgb": "637d8a",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "16": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "17": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "18": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "19": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "20": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "21": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    }
+  }
+}
