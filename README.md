@@ -14,8 +14,8 @@ The 1985 revision brought new six-cylinder engines and the 5.6-litre V8. The **5
 
 ## Installation
 
-1. [Download 900000126.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W126/raw/refs/heads/main/production/900000126.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000126.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W126/raw/refs/heads/main/production/900000126.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000126/workshopconfig.ini`.
 
 ## Vehicles
